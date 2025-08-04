@@ -8,63 +8,130 @@
     <style>
         .h1i{
             text-align: center;
-            justify-content: center;
             color: rgb(203, 202, 205);
             font-family: Arial, sans-serif;
-            margin-top: 50;
-            padding: 0; 
+            margin-bottom: 0px; 
         }
         .h1ii {
-             text-align: center;
+            text-align: center;
             justify-content: center;
             color: #41414C;
             font-family: Arial, sans-serif;
-            margin-top: 50;
-            margin-bottom: 50;
-            padding: 0; 
+            font-weight: bold; 
         }
         .pi {
            text-align: center;
             justify-content: center;
             color: rgb(203, 202, 205);
             font-family: Arial, sans-serif;
-            margin-top: 70;
-            padding: 0; 
+            margin-top: 0; 
         }
         .box1 { 
             background-color: white; 
             width: 200px;
-            padding: 2px;
+            padding: 20px;
             border-radius: 5px;
             box-shadow: 0 2px 4px;
             border-top: 2px solid red;
             justify-content: center;
+            grid-column: 2;
+            grid-row: 1;
+            text-align: center;
+            position: relative;
+        }
+        .box2 {
+            background-color: white; 
+            width: 200px;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px;
+            border-top: 2px solid green;
+            justify-content: center;
             margin-top: 50;
             text-align: center;
+            grid-column: 1;
+            grid-row: 2;
         }
+        .box3 {
+            background-color: white; 
+            width: 200px;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px;
+            border-top: 2px solid blue;
+            justify-content: center;
+            margin-top: 50;
+            text-align: center;
+            grid-column: 3;
+            grid-row: 2;
+        }
+        .box4 {
+            background-color: white; 
+            width: 200px;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px;
+            border-top: 2px solid yellow;
+            justify-content: center;
+            margin-top: 50;
+            text-align: center;
+            grid-column: 2;
+            grid-row: 3;
+        }
+        .box0 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto auto;
+            justify-items: center;
+            gap: 20px;
+            margin-top: 60px;
+        }
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            background-color: #ffff;
+            border-radius: 10px;
+            padding: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        
     </style>
 
 </head>
-<body>
-    <div>
-    <h1 class="h1i">Reliable, efficient delivery</h1>
-    <h1 class="h1ii">Powered by Technology</h1>
-    <p class="pi" >our Artificial inteligence powered tools use millions of project data</p>
-    <p class="pi">points to ensure that your project is succesful</p>
-    </div> 
-    <div class="box1">
-        <h3>Team Builder</h3>
-        <p>Scans our talent network to create the optimal team for your project</p>
+<body style="padding: 100px;display: flex; align-items: center; font-family: arial,sans-serif; justify-content: center;">
+    <div class="container">
+        <div>
+
+            <h2 class="h1i">Reliable, efficient delivery</h2>
+            <h1 class="h1ii">Powered by Technology</h1>
+            <p class="pi" >our Artificial inteligence powered tools use millions of project data</p>
+            <p class="pi">points to ensure that your project is succesful</p>
+        </div> 
+        <div class="box0">
+            <div class="box1">
+                <h3>Team Builder</h3>
+                <p>Scans our talent network to create the optimal team for your project</p>
+            </div>
+            <div class="box2">
+
+                <h3>Supervisor</h3>
+                <p>Monitors activity to identify project roadblocks</p>
+            </div>
+            <div class="box3">
+
+                <h3>Calculator</h3>
+                <p>Uses data from past projects to provide better delivery estimates</p>
+            </div>
+            <div class="box4">
+                
+                <h3>Karma</h3>
+                <p>Regularly evaluates our talent to ensure quality</p>
+            </div>
+        </div>
     </div>
-    <div>
-        <h3>Supervisor</h3>
-        <p>Monitors activity to identify project roadblocks</p>
-    </div>
-    <div>
-        <h3>Calculator</h3>
-        <p>Uses data from past projects to provide better delivery estimates</p>
-    </div>
-    <div>Karma</div>
-    <p>Regularly evaluates our talent to ensure quality</p>
 </body>
 </html>
